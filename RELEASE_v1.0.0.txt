@@ -1,0 +1,21 @@
+Release v1.0.0 - Triggering automated build and publish
+
+This file triggers the GitHub Actions workflow to build and publish
+Mastermind IDE for Windows, macOS (x64 + ARM64), and Linux.
+
+Built with:
+- Node.js 20
+- TypeScript
+- Electron
+- React
+- electron-builder
+
+Platforms:
+✓ Windows (x64)
+✓ macOS (x64 + ARM64)
+✓ Linux
+
+The workflow will automatically:
+1. Build for all three platforms
+2. Package with electron-builder
+3. Publish to GitHub Releases
